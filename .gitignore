@@ -1,0 +1,31 @@
+
+# Backend
+backend/__pycache__/
+backend/venv/
+backend/.venv/
+backend/.env
+backend/node_modules/
+backend/venv/
+backend/distilbert_final/
+
+# Frontend
+frontend/node_modules/
+frontend/.next/
+frontend/.env
+frontend/.env.local/
+frontend/.env.local
+frontend/public
+frontend/.git_backup/
+# Python generated files
+*.pyc
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+Final_cyberbullying_analytics.csv
+report.docx

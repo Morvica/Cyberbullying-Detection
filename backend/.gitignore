@@ -1,0 +1,25 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Python virtual environment
+venv/
+.venv/
+
+# Environment variables
+.env
+.env.*
+
+# Model files and generated artifacts (if not required in Git)
+label_encoder.pkl
+labels.json
+
+# Node dependencies
+node_modules/
+
+# Ignore generated build files
+dist/
+build/
+
+distilbert_final/
